@@ -1,0 +1,11 @@
+.DS_Store
+__pycache__/
+*.pyc
+raw/
+scripts/
+03_pilot_opening/
+04_vsr_bench/
+*.mp4
+*.mkv
+*.avi
+*.mov
