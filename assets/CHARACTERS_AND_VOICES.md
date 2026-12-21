@@ -1,7 +1,35 @@
 # 《淤泥之花与空心石》角色原设图与声音来源参考手册
 
-> **用途说明**：本目录归档《淤泥之花与空心石》全剧 **18 位核心角色** 在原视频（UP 主：歌味觉死，`BV1v64y1y79w`）中采用的**原作人设参考图**（`assets/characters/`）以及对应的**官方声优（CV）/ 声音来源与配音风格参考**，供个人 AI 动画资产管理、首帧生成、Kling 4.5 提示词声线描述及语音克隆选角使用。  
+> **用途说明**：本目录归档《淤泥之花与空心石》全剧 **18 位核心角色（共 19 组造型，含菲利普/比尔双形态）** 的两套资产：  
+> 1. **`assets/sheets/`（统一现代 TV 动画番剧官设表 · 全 19 张）**：16:9 纯白底无字，左侧全身正背立绘（严格校准真实头身比）+ 右侧 6 格专属面部表情集，可直接作为分镜首帧与 Kling 4.5 锁脸母版。  
+> 2. **`assets/characters/`（原动漫出处参考图 · 共 35 张）** 与下方完整官方 CV / 声音来源参考。  
 > **版权提示**：本目录内所有角色立绘与声优出处均归属各自原动漫作品版权方，**仅限个人试片与技术学习参考**；若未来公开发布或商业化发行，建议替换为原创美术设定与合规配音。
+
+---
+
+## 零、统一现代 TV 番人设表速查（`assets/sheets/`，全 19 张）
+
+| 编号 | 角色 | 现代 TV 番人设表（正背立绘 + 6 表情集） | 校准头身比 |
+| :---: | :--- | :--- | :---: |
+| 01 | **莲（Lotus）** | [01_lotus_sheet.jpg](sheets/01_lotus_sheet.jpg) | 5 头身（娇小原设） |
+| 02 | **佐井亚子（Sai Ako）** | [02_ako_sheet.jpg](sheets/02_ako_sheet.jpg) | 6.8–7 头身 |
+| 03 | **克拉肯（Kraken）** | [03_kraken_sheet.jpg](sheets/03_kraken_sheet.jpg) | 7–7.5 头身 |
+| 04 | **泰勒·比安琪（Taylor Bianchi）** | [04_taylor_sheet.jpg](sheets/04_taylor_sheet.jpg) | 7.5–8 头身（重型肌肉斗神） |
+| 05a | **比尔·贝瑞斯（伪装态）** | [05a_bill_sheet.jpg](sheets/05a_bill_sheet.jpg) | 7.5 头身 |
+| 05b | **菲利普·德米安诺（本尊态）** | [05b_philip_sheet.jpg](sheets/05b_philip_sheet.jpg) | 7.5 头身 |
+| 06 | **戴俄莲·埃德加（吉尔）** | [06_daelian_sheet.jpg](sheets/06_daelian_sheet.jpg) | 6.8–7 头身 |
+| 07 | **马歇尔·兰博里（Marshall）** | [07_marshall_sheet.jpg](sheets/07_marshall_sheet.jpg) | 7.8 头身 |
+| 08 | **保罗·德米安诺（Paul）** | [08_paul_sheet.jpg](sheets/08_paul_sheet.jpg) | 7.5–8 头身（210cm 巨汉） |
+| 09 | **沃登·王（Warden Wang）** | [09_warden_sheet.jpg](sheets/09_warden_sheet.jpg) | 7.8 头身 |
+| 10 | **维克特·季默里（Victor）** | [10_victor_sheet.jpg](sheets/10_victor_sheet.jpg) | 7.8 头身 |
+| 11 | **艾琳·德米安诺（Elene）** | [11_elene_sheet.jpg](sheets/11_elene_sheet.jpg) | 7.3 头身 |
+| 12 | **阿曼达·贝纳戴特（Amanda）** | [12_amanda_sheet.jpg](sheets/12_amanda_sheet.jpg) | 7 头身 |
+| 13 | **汤姆医生（Dr. Tom）** | [13_tom_sheet.jpg](sheets/13_tom_sheet.jpg) | 7 头身 |
+| 14 | **乔凡尼·瓦伦蒂诺（Valentino）** | [14_valentino_sheet.jpg](sheets/14_valentino_sheet.jpg) | 7.8 头身 |
+| 15 | **莎菲尔·利特温（Sapphire）** | [15_sapphire_sheet.jpg](sheets/15_sapphire_sheet.jpg) | 6.8–7 头身 |
+| 16 | **克洛艾（Chloe）** | [16_chloe_sheet.jpg](sheets/16_chloe_sheet.jpg) | 6.8–7 头身 |
+| 17 | **平头钉 / 克兹洛夫（Flathead）** | [17_flathead_sheet.jpg](sheets/17_flathead_sheet.jpg) | 7.8 头身 |
+| 18 | **艾尔多·埃德加（Elda Edgar）** | [18_elda_sheet.jpg](sheets/18_elda_sheet.jpg) | 7–7.3 头身 |
 
 ---
 
